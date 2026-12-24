@@ -1,0 +1,835 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sathish Kumar | Technical Solution Architect</title>
+
+<meta name="description" content="Professional portfolio of Sathish Kumar, Technical Solution Architect specialising in RPA, enterprise automation and intelligent automation.">
+
+<style>
+
+:root {
+
+  --bg: #0b1120;
+
+  --panel: #131e32;
+
+  --text: #edf2f7;
+
+  --muted: #a6b3c5;
+
+  --accent: #38bdf8;
+
+  --border: #26364e;
+
+}
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  line-height: 1.7;
+
+}
+
+header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+  background: rgba(11,17,32,0.96);
+
+  border-bottom: 1px solid var(--border);
+
+  padding: 16px 7%;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+}
+
+.logo {
+
+  color: var(--accent);
+
+  font-size: 21px;
+
+  font-weight: bold;
+
+}
+
+nav a {
+
+  color: var(--text);
+
+  text-decoration: none;
+
+  margin-left: 18px;
+
+  font-size: 14px;
+
+}
+
+nav a:hover {
+
+  color: var(--accent);
+
+}
+
+section {
+
+  padding: 75px 8%;
+
+  max-width: 1200px;
+
+  margin: auto;
+
+}
+
+.hero {
+
+  min-height: 570px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+}
+
+.eyebrow {
+
+  color: var(--accent);
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  font-size: 13px;
+
+}
+
+h1 {
+
+  font-size: clamp(36px, 6vw, 58px);
+
+  line-height: 1.15;
+
+  margin: 18px 0;
+
+}
+
+h2 {
+
+  font-size: 30px;
+
+  margin-bottom: 25px;
+
+}
+
+h3 {
+
+  color: var(--accent);
+
+  margin-bottom: 8px;
+
+}
+
+p {
+
+  color: var(--muted);
+
+  margin-bottom: 14px;
+
+}
+
+.hero-description {
+
+  max-width: 720px;
+
+  font-size: 18px;
+
+}
+
+.buttons {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-top: 25px;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  padding: 12px 22px;
+
+  border-radius: 7px;
+
+  background: var(--accent);
+
+  color: #06111d;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+}
+
+.btn-outline {
+
+  background: transparent;
+
+  border: 1px solid var(--accent);
+
+  color: var(--accent);
+
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 18px;
+
+}
+
+.card {
+
+  background: var(--panel);
+
+  border: 1px solid var(--border);
+
+  padding: 23px;
+
+  border-radius: 12px;
+
+}
+
+.card p {
+
+  margin-bottom: 0;
+
+}
+
+.tags {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+}
+
+.tag {
+
+  background: var(--panel);
+
+  border: 1px solid var(--border);
+
+  color: var(--accent);
+
+  padding: 8px 13px;
+
+  border-radius: 20px;
+
+  font-size: 14px;
+
+}
+
+.timeline {
+
+  border-left: 2px solid var(--accent);
+
+  padding-left: 25px;
+
+  margin-left: 8px;
+
+}
+
+.job {
+
+  margin-bottom: 32px;
+
+  position: relative;
+
+}
+
+.job::before {
+
+  content: "";
+
+  width: 12px;
+
+  height: 12px;
+
+  background: var(--accent);
+
+  border-radius: 50%;
+
+  position: absolute;
+
+  left: -32px;
+
+  top: 8px;
+
+}
+
+.date {
+
+  color: var(--accent);
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+}
+
+ul {
+
+  padding-left: 20px;
+
+  color: var(--muted);
+
+}
+
+li {
+
+  margin-bottom: 8px;
+
+}
+
+.contact {
+
+  text-align: center;
+
+  background: var(--panel);
+
+  border-radius: 14px;
+
+  padding: 45px 20px;
+
+}
+
+.contact a {
+
+  color: var(--accent);
+
+  text-decoration: none;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 25px;
+
+  color: var(--muted);
+
+  border-top: 1px solid var(--border);
+
+  font-size: 13px;
+
+}
+
+@media(max-width: 600px) {
+
+  header {
+
+    padding: 14px 5%;
+
+  }
+
+  nav {
+
+    justify-content: center;
+
+  }
+
+  nav div:last-child {
+
+    text-align: center;
+
+  }
+
+  nav a {
+
+    margin: 0 7px;
+
+    font-size: 12px;
+
+  }
+
+  section {
+
+    padding: 55px 6%;
+
+  }
+
+  .hero {
+
+    min-height: 480px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <nav>
+
+    <div class="logo">SK.</div>
+
+    <div>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#experience">Experience</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </div>
+
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <span class="eyebrow">Technical Solution Architect</span>
+
+  <h1>Sathish Kumar</h1>
+
+  <h3>RPA | Intelligent Automation | Enterprise Integration</h3>
+
+  <p class="hero-description">
+
+    Technology professional with 17 years of experience,
+
+    including 15 years in technical roles and 2 years in
+
+    banking. Specialising in automation architecture,
+
+    technical solution assessments, enterprise integration
+
+    and intelligent automation.
+
+  </p>
+
+  <div class="buttons">
+
+    <a class="btn" href="#contact">Contact Me</a>
+
+    <a class="btn btn-outline" href="#experience">Explore Experience</a>
+
+  </div>
+
+</section>
+
+<section id="about">
+
+  <span class="eyebrow">Introduction</span>
+
+  <h2>About Me</h2>
+
+  <p>
+
+    I am a Technical Solution Architect with experience across
+
+    banking, insurance and automobile domains. My professional
+
+    journey includes solution design, application development,
+
+    testing, production support, implementation and robotic
+
+    process automation.
+
+  </p>
+
+  <p>
+
+    I focus on evaluating business requirements, designing
+
+    scalable technical solutions, reviewing automation
+
+    architectures and enabling effective integration between
+
+    enterprise applications.
+
+  </p>
+
+  <p>
+
+    My approach combines technical understanding,
+
+    problem-solving and practical automation strategies
+
+    to deliver sustainable business solutions.
+
+  </p>
+
+</section>
+
+<section id="skills">
+
+  <span class="eyebrow">Technical Expertise</span>
+
+  <h2>Core Skills</h2>
+
+  <div class="tags">
+
+    <span class="tag">Blue Prism</span>
+
+    <span class="tag">Pega RPA</span>
+
+    <span class="tag">UiPath</span>
+
+    <span class="tag">Automation Anywhere</span>
+
+    <span class="tag">C# .NET</span>
+
+    <span class="tag">Java</span>
+
+    <span class="tag">Selenium</span>
+
+    <span class="tag">SQL Server</span>
+
+    <span class="tag">VBA</span>
+
+    <span class="tag">REST API Integration</span>
+
+    <span class="tag">Solution Architecture</span>
+
+    <span class="tag">Technical Assessment</span>
+
+    <span class="tag">Enterprise Integration</span>
+
+    <span class="tag">Production Support</span>
+
+    <span class="tag">Process Automation</span>
+
+  </div>
+
+</section>
+
+<section id="experience">
+
+  <span class="eyebrow">Career Journey</span>
+
+  <h2>Professional Experience</h2>
+
+  <div class="timeline">
+
+    <div class="job">
+
+      <span class="date">October 2023 – Present</span>
+
+      <h3>National Bank of Kuwait (NBK)</h3>
+
+      <p>Technical Solution Architect – Blue Prism / RPA</p>
+
+      <ul>
+
+        <li>Perform technical solution assessments and architecture reviews.</li>
+
+        <li>Review business requirements and provide technical recommendations.</li>
+
+        <li>Support automation solution design and implementation handoffs.</li>
+
+        <li>Contribute to more than 60 processes and 100 change requests.</li>
+
+        <li>Explore alternative automation approaches and enterprise integration solutions.</li>
+
+      </ul>
+
+    </div>
+
+    <div class="job">
+
+      <span class="date">December 2019 – October 2023</span>
+
+      <h3>Accenture</h3>
+
+      <p>RPA Technical Solution Architecture</p>
+
+      <ul>
+
+        <li>Worked on enterprise automation initiatives.</li>
+
+        <li>Contributed to Ford Check-In CNAV to HCM migration automation.</li>
+
+        <li>Supported automation involving approximately 90,000 cases.</li>
+
+        <li>Worked on Course Upload and PDU Update automation projects.</li>
+
+      </ul>
+
+    </div>
+
+    <div class="job">
+
+      <span class="date">January 2017 – December 2019</span>
+
+      <h3>EY LLP</h3>
+
+      <p>Technology and Automation</p>
+
+      <p>Contributed to technology and automation initiatives
+
+      in an enterprise professional-services environment.</p>
+
+    </div>
+
+    <div class="job">
+
+      <span class="date">October 2014 – January 2017</span>
+
+      <h3>BSS Pvt Ltd</h3>
+
+      <p>Process Expert</p>
+
+      <p>Worked on process and operational activities.</p>
+
+    </div>
+
+    <div class="job">
+
+      <span class="date">July 2008 – October 2014</span>
+
+      <h3>Scope International Pvt Ltd</h3>
+
+      <p>Senior Technical Analyst</p>
+
+      <p>Built technical experience in enterprise applications
+
+      and technology support.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="projects">
+
+  <span class="eyebrow">Selected Contributions</span>
+
+  <h2>Key Achievements</h2>
+
+  <div class="grid">
+
+    <div class="card">
+
+      <h3>Enterprise Automation</h3>
+
+      <p>
+
+        Contributed to more than 60 automation processes
+
+        and over 100 change requests in a banking environment.
+
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Large-Scale Migration</h3>
+
+      <p>
+
+        Contributed to the Ford Check-In CNAV to HCM
+
+        migration automation, involving approximately
+
+        90,000 cases.
+
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>OTP Automation</h3>
+
+      <p>
+
+        Worked on an automated OTP generation approach
+
+        to support automation requirements.
+
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Alternative Automation</h3>
+
+      <p>
+
+        Explored Selenium-based alternatives, Captcha-related
+
+        solutions and Microsoft Copilot approaches for
+
+        extracting public newspaper information.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <span class="eyebrow">Professional Focus</span>
+
+  <h2>Architecture & Innovation</h2>
+
+  <div class="grid">
+
+    <div class="card">
+
+      <h3>Solution Architecture</h3>
+
+      <p>Technical design, feasibility assessments and architecture reviews.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Enterprise Integration</h3>
+
+      <p>REST APIs, database integration and application connectivity.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Intelligent Automation</h3>
+
+      <p>Evaluating automation opportunities and alternative technical approaches.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <div class="contact">
+
+    <span class="eyebrow">Let's Connect</span>
+
+    <h2>Get in Touch</h2>
+
+    <p>
+
+      Open to connecting with technology professionals
+
+      and discussing solution architecture and automation.
+
+    </p>
+
+    <p>
+
+      Email:
+
+      <a href="mailto:kumar.pichandi05@gmail.com">
+
+        kumar.pichandi05@gmail.com
+
+      </a>
+
+    </p>
+
+    <p>
+
+      LinkedIn:
+
+      <a href="https://www.linkedin.com/in/sathish-kumar-103385142/"
+
+         target="_blank" rel="noopener noreferrer">
+
+        View LinkedIn Profile
+
+      </a>
+
+    </p>
+
+  </div>
+
+</section>
+
+<footer>
+
+  © 2026 Sathish Kumar. All rights reserved.
+
+</footer>
+
+</body>
+
+</html>
